@@ -15,7 +15,7 @@ HOW I BUILT IT
 - Core Scripting: Python 3
 - Network Connection: Netmiko 
 - Data & Translation: PyYAML, Jinja2
-- Terminal UI: Click, Rich
+- Terminal UI: Click, Rich - to automatically transform plain, difficult-to-read command-line interface (CLI) help messages into visually appealing, color-coded, and organized documentation with minimal code changes
 - Tested On: Cisco DevNet Always-On Sandboxes (Catalyst 9000 / IOS XE)
 
 HOW TO USE IT
