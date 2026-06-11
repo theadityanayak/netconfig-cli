@@ -1,0 +1,11 @@
+{% for iface in interfaces %}
+interface {{ iface.name }}
+ description {{ iface.description }}
+ ip address {{ iface.ip_address }} {{ iface.subnet_mask }}
+ {% if iface.shutdown %}
+ shutdown
+ {% else %}
+ no shutdown
+ {% endif %}
+!
+{% endfor %}

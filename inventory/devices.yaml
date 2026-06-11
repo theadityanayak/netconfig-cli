@@ -1,0 +1,8 @@
+devices:
+  - hostname: devnetsandboxiosxec9k.cisco.com
+    alias: core-router
+    device_type: cisco_ios
+    username: adityanayak200447
+    password: aditya@72
+    port: 22
+
